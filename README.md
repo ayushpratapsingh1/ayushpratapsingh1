@@ -1,70 +1,26 @@
-# Ayush Singh
+## Ayush Pratap Singh
 
-## About Me
+DevOps Engineer at Reltio. I run cloud platforms on AWS, GCP and Kubernetes, and I build the automation and dashboards that keep them reliable and cost-aware (FinOps).
 
-I am a Cloud and DevOps Engineer with a growing focus on FinOps practices.  
-My professional interests revolve around designing scalable, cost-efficient, and observable cloud systems.  
-I enjoy solving problems related to infrastructure automation, deployment workflows, and cloud cost governance.
+[Portfolio](https://ayushpratapsingh.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ayushpratapsingh1/) · [Resume](https://drive.google.com/file/d/1li4x8MnN0rIaSthOM521y9HoykJjYwai/view?usp=sharing) · [Email](mailto:ayushpratapds@gmail.com)
 
-Currently, I am deepening my expertise in Kubernetes, Infrastructure as Code (Terraform), and AWS cloud architecture.  
-I also work on FinOps automation projects that integrate cloud run functions, AWS Lambda, and Grafana dashboards for real-time cost monitoring.
+### What I work on
 
-I believe in building reliable systems that are not only technically efficient but also financially optimized.
+- Kubernetes operations, GitOps with Argo CD, and CI/CD pipelines
+- Infrastructure as Code with Terraform across AWS and GCP
+- Cloud cost visibility: BigQuery pipelines, Grafana dashboards, cost automation
 
-**Portfolio:** [https://ayushdev.tech/](https://ayushdev.tech/)  
-**Resume:** [View Resume](https://drive.google.com/file/d/1li4x8MnN0rIaSthOM521y9HoykJjYwai/view?usp=sharing)  
-**Email:** [ayushpratapds@gmail.com](mailto:ayushpratapds@gmail.com)
+### Stack
 
----
+`AWS` `GCP` `Kubernetes` `Terraform` `Docker` `Argo CD` `Jenkins` `GitHub Actions` `Grafana` `BigQuery` `Python` `Bash` `Linux`
 
-## Technical Skills
+### Selected projects
 
-### Cloud Platforms
-- Amazon Web Services (AWS)
-- Google Cloud Platform (GCP)
-- Microsoft Azure
-
-### Infrastructure & Automation
-- Kubernetes (EKS, Minikube)
-- Terraform
-- Docker
-- Jenkins
-- GitHub Actions
-- Ansible
-- Bash & Python scripting
-
-### FinOps & Monitoring
-- Grafana Dashboards
-- AWS CloudWatch
-- Google Cloud Run Functions
-- AWS Lambda
-- Java SDK Integrations for cost automation
-
-### Development
-- JavaScript, TypeScript
-- Node.js, Express.js
-- React.js, Next.js
-- MongoDB
-- REST APIs and Microservices
-
-### Operating Systems & Tools
-- Linux Administration
-- Git and Version Control
-- Nginx and Web Server Management
-
----
-
-## Current Focus Areas
-
-- Cloud cost optimization and FinOps automation  
-- End-to-end DevOps pipeline development  
-- Infrastructure as Code with Terraform  
-- Observability through metrics and dashboards  
-- Kubernetes deployments and microservice scalability  
-
----
-
-## Professional Goals
-
-My goal is to bridge the gap between engineering excellence and financial responsibility in cloud environments.  
-I aim to develop systems that are automated, observable, and financially transparent, enabling organizations to scale sustainably.
+| Project | What it is |
+|---|---|
+| [EC2-Deployment-with-Docker](https://github.com/ayushpratapsingh1/EC2-Deployment-with-Docker-for-MERN-Project) | Containerized app on EC2 with Terraform, Docker, GitHub Actions and Nginx |
+| [BookStore](https://github.com/ayushpratapsingh1/BookStore) | Full-stack MERN app, containerized and deployed on AWS ([live](https://apsbookstore.vercel.app/)) |
+| [Portfolio](https://github.com/ayushpratapsingh1/Portfolio) | Personal site built with Vite and React ([live](https://ayushpratapsingh.netlify.app/)) |
+| [HTTP-Server](https://github.com/ayushpratapsingh1/HTTP-Server) | Minimal HTTP server in Python, written against the protocol |
+| [Custom-Shell](https://github.com/ayushpratapsingh1/Custom-Shell) | Unix-style shell in C++ |
+| [AI-Study-App](https://github.com/ayushpratapsingh1/AI-Study-App) | AI tutoring app with a React front end and a Python service ([live](https://ai-study-tool.vercel.app/)) |
