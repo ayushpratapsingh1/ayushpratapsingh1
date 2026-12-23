@@ -84,8 +84,7 @@ Currently working towards **HashiCorp Terraform Associate**, with **CKA** next.
 ### GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayushpratapsingh1&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=cbb48a&text_color=f2efe8&icon_color=cbb48a&include_all_commits=true&count_private=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpratapsingh1&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=cbb48a&text_color=f2efe8" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=ayushpratapsingh1&show_icons=true&hide_border=true&hide=contribs&bg_color=0a0a0b&title_color=cbb48a&text_color=f2efe8&icon_color=cbb48a" alt="GitHub stats" height="165">
 </p>
 
 <p align="center">
